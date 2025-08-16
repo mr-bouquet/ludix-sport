@@ -1,0 +1,17 @@
+    @font-face {
+        font-family: "Aubrey";
+        src: url("./fonts/Aubrey-Regular.ttf");
+    }
+    
+    @font-face {
+        font-family: "MonteCarlo";
+        src: url("./fonts/MonteCarlo-Regular.ttf");
+    }
+    
+    .aubrey {
+        font-family: "Aubrey";
+    }
+    
+    .monte-carlo {
+        font-family: "MonteCarlo";
+    }

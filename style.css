@@ -1,0 +1,197 @@
+:root {
+    --header: 10vh;
+    --menu: 16.25vw;
+}
+
+body {
+    display: flex;
+    overflow: hidden;
+    background-color: #884c2e;
+    flex-direction: row;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+aside {
+    width: var(--menu);
+    height: 100%;
+    background-color: #884c2e;
+    display: flex;
+    flex-direction: column;
+}
+
+div#logo {
+    display: flex;
+    flex-direction: row;
+    height: var(--header);
+    padding: 0.15rem;
+}
+
+div#logo span {
+    color: antiquewhite;
+}
+
+div#logo span:first-child {
+    font-size: 28px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: -10px;
+}
+
+div#logo span:last-child {
+    font-size: 10px;
+    font-style: italic;
+    font-family: sans-serif;
+    margin-left: 5px;
+}
+
+nav#menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    height: 60%;
+}
+
+header {
+    width: 100%;
+    height: var(--header);
+}
+
+nav#header {
+    background-color: whitesmoke;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+section#page {
+    display: flex;
+    flex-direction: column;
+    width: calc(100vw - var(--menu));
+}
+
+main {
+    background-color: whitesmoke;
+    display: flex;
+    overflow: auto;
+    width: 100%;
+    justify-content: center;
+    height: calc(100vh - var(--header));
+}
+
+nav#menu>a {
+    border: 1px solid whitesmoke;
+    width: 50%;
+    text-align: center;
+    padding: 0.25rem 0.75rem;
+    border-radius: 3em;
+    color: whitesmoke;
+}
+
+nav#menu>a:hover {
+    background-color: whitesmoke;
+    color: black;
+}
+
+a {
+    color: unset;
+    text-decoration: none;
+    font-family: "Aubrey";
+    font-size: 18px;
+    font-weight: bold;
+}
+
+main>div#conteneur {
+    height: 100%;
+    width: 85%;
+}
+
+main article#info {
+    background-color: #884c2e;
+    padding: 0.75rem 1.75rem;
+    border-radius: 20px;
+}
+
+h3,
+h4 {
+    margin: 0;
+    color: antiquewhite;
+}
+
+.mb-4 {
+    margin-bottom: 2rem;
+}
+
+h3.mb-4 {
+    font-family: Impact;
+    font-weight: unset;
+    font-size: 18pt;
+}
+
+h4.mb-4 {
+    font-family: cursive;
+    font-weight: unset;
+    font-size: 12pt;
+}
+
+article#info>a#button-actu {
+    background-color: whitesmoke;
+    border-radius: 10px;
+    color: #884c2e;
+    padding: 0 0.75rem;
+    font-family: cursive;
+    font-size: 14px;
+}
+
+div.sport {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+div.sport>img {
+    border: 5px solid black;
+    border-radius: 25px;
+}
+
+section#a-la-une {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    height: 100%;
+}
+
+section>div#sports {
+    display: grid;
+    row-gap: 2rem;
+    column-gap: 4rem;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+span.title {
+    font-size: 14pt;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+span.subtitle {
+    text-overflow: ellipsis;
+    text-wrap: balance;
+    font-family: cursive;
+    font-size: 12pt;
+    text-align: center;
+}
+
+header a:hover {
+    border: 1px solid black;
+    padding: 0.5rem;
+    border-radius: 25px;
+    background-color: black;
+    color: whitesmoke;
+}

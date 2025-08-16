@@ -1,0 +1,12 @@
+table {
+    border: 1px solid black;
+    /* permet de compacter ou non les cellules (collapse ou separate)  */
+    border-collapse: collapse;
+    width: 80vh;
+}
+
+td,
+th {
+    border: 1px solid black;
+    text-align: center;
+}
